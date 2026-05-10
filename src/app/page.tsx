@@ -137,8 +137,8 @@ export default function LandingPage() {
       members={[
         { id: "tm1", name: "Loving Family", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397757519-9krt3czx.jpg", imageAlt: "mother smiling warm portrait" },
         { id: "tm2", name: " Friend", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397576963-oabaoahx.jpg", imageAlt: "cheerful friend smiling" },
-        { id: "tm3", name: "Support Network", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397646582-n79lq9d5.jpg", imageAlt: "portrait daughter smiling" },
-        { id: "tm4", name: "Happy Circle", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397614373-slbxrzn7.jpg", imageAlt: "portrait adult son smiling" },
+        { id: "tm3", name: "Yonger son  ", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397646582-n79lq9d5.jpg", imageAlt: "portrait daughter smiling" },
+        { id: "tm4", name: "Brothers ", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778400073771-6bw01exe.jpg", imageAlt: "portrait adult son smiling" },
       ]}
       memberVariant="card"
     />
