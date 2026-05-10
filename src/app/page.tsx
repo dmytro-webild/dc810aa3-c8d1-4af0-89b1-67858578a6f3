@@ -46,7 +46,7 @@ export default function LandingPage() {
       background={{ variant: "plain" }}
       title="Celebrating Amrita Pandey"
       description="A digital tribute honoring the love, grace, and strength of the most wonderful woman in our lives this Mother's Day."
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-geometrical-cupboards_23-2148518398.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397525237-rpj1w8lp.jpg"
       imageAlt="elegant floral background soft pink"
     />
   </div>
@@ -62,7 +62,7 @@ export default function LandingPage() {
         { title: "Strength & Grace", description: "Handling life with wisdom and dignity." },
         { title: "Family First", description: "Building a home filled with laughter and care." },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/family-with-little-son-autumn-park_1157-22267.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397494079-f4yfphlf.jpg"
       mediaAnimation="slide-up"
       imageAlt="mother smiling warm portrait"
     />
@@ -76,9 +76,9 @@ export default function LandingPage() {
       features={[
         {
           title: "Precious Memories",          description: "Captured moments of joy and togetherness.",          bentoComponent: "media-stack",          items: [
-            { imageSrc: "http://img.b2bpic.net/free-photo/great-composition-with-slate-books-decorative-flower_23-2147624911.jpg", imageAlt: "cherished memory frame" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/gentle-stylish-couple-are-having-walk-autumn-park_1157-14236.jpg", imageAlt: "warm embrace home" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/spring-background-mothers-white-flowers_1303-2019.jpg", imageAlt: "flowers bouquet elegant gift" },
+            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397561424-ezx6lw98.jpg", imageAlt: "cherished memory frame" },
+            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397576963-oabaoahx.jpg", imageAlt: "warm embrace home" },
+            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397549586-aofydubq.jpg", imageAlt: "flowers bouquet elegant gift" },
           ]
         },
         {
@@ -112,11 +112,11 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Family Member", role: "Supporter", company: "Home", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/half-profile-image-cheerful-attractive-middle-aged-woman-with-short-gray-hair-wrinkles-having-fun-laughing-joke-smiling-broadly-camera_343059-1891.jpg", imageAlt: "portrait elderly woman smiling" },
-        { id: "2", name: "Loving Child", role: "Inspired", company: "Life", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/family-park_1157-8599.jpg", imageAlt: "portrait daughter smiling" },
-        { id: "3", name: "Beloved Son", role: "Grateful", company: "Life", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-family-with-daughter-meadow_1303-24402.jpg", imageAlt: "portrait adult son smiling" },
-        { id: "4", name: "Close Friend", role: "Friend", company: "Society", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-touching-chin-posing-camera-city-park_1262-20572.jpg", imageAlt: "cheerful friend smiling" },
-        { id: "5", name: "Relative", role: "Admirer", company: "Community", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/woman-soaking-up-sun-with-blanket-while-out-nature_23-2148648046.jpg", imageAlt: "portrait elderly woman smiling" },
+        { id: "1", name: "Family Members", role: "Supporter", company: "Home", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397614373-slbxrzn7.jpg", imageAlt: "portrait elderly woman smiling" },
+        { id: "2", name: "Loving Child", role: "Inspired", company: "Life", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397646582-n79lq9d5.jpg", imageAlt: "portrait daughter smiling" },
+        { id: "3", name: "Beloved Son", role: "Grateful", company: "Life", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397658666-xv2xipsv.jpg", imageAlt: "portrait adult son smiling" },
+        { id: "4", name: "Close Friend", role: "Friend", company: "Society", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397678630-026kec2q.jpg", imageAlt: "cheerful friend smiling" },
+        { id: "5", name: "Brothers  ", role: "Admirer", company: "Community", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397705145-h18ct3mx.jpg", imageAlt: "portrait elderly woman smiling" },
       ]}
       kpiItems={[
         { value: "100%", label: "Love" },
@@ -135,10 +135,10 @@ export default function LandingPage() {
       tag="Our Family"
       membersAnimation="slide-up"
       members={[
-        { id: "tm1", name: "Loving Family", imageSrc: "http://img.b2bpic.net/free-photo/mummy-is-covering-daughter-by-scarf_329181-20618.jpg", imageAlt: "mother smiling warm portrait" },
-        { id: "tm2", name: "Beloved Friends", imageSrc: "http://img.b2bpic.net/free-photo/cute-smiling-curly-woman-lean-wall_176420-16738.jpg", imageAlt: "cheerful friend smiling" },
-        { id: "tm3", name: "Support Network", imageSrc: "http://img.b2bpic.net/free-photo/happy-smiling-flirty-glance-closeup-portrait-blonde-model-with-ideal-skin-cyrly-hair_633478-1087.jpg", imageAlt: "portrait daughter smiling" },
-        { id: "tm4", name: "Happy Circle", imageSrc: "http://img.b2bpic.net/free-photo/little-girl-laughing-with-her-father_23-2147615921.jpg", imageAlt: "portrait adult son smiling" },
+        { id: "tm1", name: "Loving Family", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397757519-9krt3czx.jpg", imageAlt: "mother smiling warm portrait" },
+        { id: "tm2", name: "Beloved Friends", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397576963-oabaoahx.jpg", imageAlt: "cheerful friend smiling" },
+        { id: "tm3", name: "Support Network", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397646582-n79lq9d5.jpg", imageAlt: "portrait daughter smiling" },
+        { id: "tm4", name: "Happy Circle", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397614373-slbxrzn7.jpg", imageAlt: "portrait adult son smiling" },
       ]}
       memberVariant="card"
     />
@@ -174,7 +174,7 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterMedia
       imageSrc="http://img.b2bpic.net/free-photo/earth-tone-floral-wallpaper_53876-94646.jpg"
-      logoText="Amrita Pandey | Mother's Day Tribute"
+      logoText="Amrita Pandey | Happy Mother's Day "
       columns={[
         { title: "Links", items: [{ label: "Home", href: "#hero" }, { label: "About", href: "#about" }] },
         { title: "Support", items: [{ label: "Messages", href: "#contact" }] },
