@@ -44,7 +44,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
       background={{ variant: "plain" }}
-      title="Celebrating Amrita Pandey"
+      title="Happy Mothers Day Mumma "
       description="A digital tribute honoring the love, grace, and strength of the most wonderful woman in our lives this Mother's Day."
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397525237-rpj1w8lp.jpg"
       imageAlt="elegant floral background soft pink"
