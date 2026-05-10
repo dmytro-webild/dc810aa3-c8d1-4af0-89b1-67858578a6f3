@@ -115,7 +115,7 @@ export default function LandingPage() {
         { id: "1", name: "Family Members", role: "Supporter", company: "Home", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397614373-slbxrzn7.jpg", imageAlt: "portrait elderly woman smiling" },
         { id: "2", name: "Loving Child", role: "Inspired", company: "Life", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397646582-n79lq9d5.jpg", imageAlt: "portrait daughter smiling" },
         { id: "3", name: "Beloved Son", role: "Grateful", company: "Life", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397658666-xv2xipsv.jpg", imageAlt: "portrait adult son smiling" },
-        { id: "4", name: "Close Friend", role: "Friend", company: "Society", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397678630-026kec2q.jpg", imageAlt: "cheerful friend smiling" },
+        { id: "4", name: " Friend", role: "Friend", company: "Society", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397678630-026kec2q.jpg", imageAlt: "cheerful friend smiling" },
         { id: "5", name: "Brothers  ", role: "Admirer", company: "Community", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397705145-h18ct3mx.jpg", imageAlt: "portrait elderly woman smiling" },
       ]}
       kpiItems={[
@@ -136,7 +136,7 @@ export default function LandingPage() {
       membersAnimation="slide-up"
       members={[
         { id: "tm1", name: "Loving Family", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397757519-9krt3czx.jpg", imageAlt: "mother smiling warm portrait" },
-        { id: "tm2", name: "Beloved Friends", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397576963-oabaoahx.jpg", imageAlt: "cheerful friend smiling" },
+        { id: "tm2", name: " Friend", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397576963-oabaoahx.jpg", imageAlt: "cheerful friend smiling" },
         { id: "tm3", name: "Support Network", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397646582-n79lq9d5.jpg", imageAlt: "portrait daughter smiling" },
         { id: "tm4", name: "Happy Circle", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397614373-slbxrzn7.jpg", imageAlt: "portrait adult son smiling" },
       ]}
