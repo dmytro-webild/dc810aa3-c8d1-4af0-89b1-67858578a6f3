@@ -46,7 +46,7 @@ export default function LandingPage() {
       background={{ variant: "plain" }}
       title="Happy Mothers Day Mumma "
       description="A digital tribute honoring the love, grace, and strength of the most wonderful woman in our lives this Mother's Day."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778397646582-n79lq9d5.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C3TN0BVUNhTwBdBtLdRITV0std/uploaded-1778398469392-dmami522.jpg"
       imageAlt="elegant floral background soft pink"
     />
   </div>
