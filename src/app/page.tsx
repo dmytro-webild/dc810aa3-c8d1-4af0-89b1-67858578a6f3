@@ -60,7 +60,7 @@ export default function LandingPage() {
       }}
       title="Celebrating Amrita Pandey"
       description="A digital tribute honoring the love, grace, and strength of the most wonderful woman in our lives this Mother's Day."
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-geometrical-cupboards_23-2148518398.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-geometrical-cupboards_23-2148518398.jpg?_wi=1"
       imageAlt="elegant floral background soft pink"
     />
   </div>
@@ -85,7 +85,7 @@ export default function LandingPage() {
           description: "Building a home filled with laughter and care.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/family-with-little-son-autumn-park_1157-22267.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/family-with-little-son-autumn-park_1157-22267.jpg?_wi=1"
       mediaAnimation="slide-up"
       imageAlt="mother smiling warm portrait"
     />
@@ -115,7 +115,7 @@ export default function LandingPage() {
               imageAlt: "flowers bouquet elegant gift",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-geometrical-cupboards_23-2148518398.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-geometrical-cupboards_23-2148518398.jpg?_wi=2",
           imageAlt: "cherished memory frame",
         },
         {
@@ -123,7 +123,7 @@ export default function LandingPage() {
           description: "Her daily acts of love define our world.",
           bentoComponent: "reveal-icon",
           icon: Heart,
-          imageSrc: "http://img.b2bpic.net/free-photo/family-with-little-son-autumn-park_1157-22267.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/family-with-little-son-autumn-park_1157-22267.jpg?_wi=2",
           imageAlt: "cherished memory frame",
         },
         {
@@ -131,7 +131,7 @@ export default function LandingPage() {
           description: "She is our rock in every storm.",
           bentoComponent: "reveal-icon",
           icon: Shield,
-          imageSrc: "http://img.b2bpic.net/free-photo/half-profile-image-cheerful-attractive-middle-aged-woman-with-short-gray-hair-wrinkles-having-fun-laughing-joke-smiling-broadly-camera_343059-1891.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/half-profile-image-cheerful-attractive-middle-aged-woman-with-short-gray-hair-wrinkles-having-fun-laughing-joke-smiling-broadly-camera_343059-1891.jpg?_wi=1",
           imageAlt: "cherished memory frame",
         },
       ]}
@@ -177,7 +177,7 @@ export default function LandingPage() {
           role: "Supporter",
           company: "Home",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/half-profile-image-cheerful-attractive-middle-aged-woman-with-short-gray-hair-wrinkles-having-fun-laughing-joke-smiling-broadly-camera_343059-1891.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/half-profile-image-cheerful-attractive-middle-aged-woman-with-short-gray-hair-wrinkles-having-fun-laughing-joke-smiling-broadly-camera_343059-1891.jpg?_wi=2",
           imageAlt: "portrait elderly woman smiling",
         },
         {
